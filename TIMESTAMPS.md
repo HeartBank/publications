@@ -108,3 +108,7 @@ heartbank.net redeployed (its copy is synced at build; the deployed bundle carri
 ### 2026-11-15 — `positions/attention-economy`
 
 `.ots` → `.r7.ots`; re-stamped, calendar-only at push. §6 names the sister bodies' case; *in any form* is untouched. **Chain:** OTS + TSA (`2026-11-15.sha256`) + index 2.5.81. No DOI (position).
+
+### 2026-12-04 — `positions/share-is-the-wedge`
+
+`.ots` → `.r4.ots` (the retiring proof Bitcoin-complete); re-stamped, calendar-only at push. New §9 *A second wedge? The order* (queued 2026-11-26), narrowed after the refuter; §9–12 renumbered 10–13. **Chain:** OTS + TSA (`2026-12-04.sha256`) + index 2.5.93. No DOI (position).
