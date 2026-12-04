@@ -35,7 +35,7 @@ Every gratitude economy faces the same structural flaw at the top of its funnel:
 
 HeartBank's position is that the solution is **not** to make thanking more frequent — that would debase it — but to **decouple distribution frequency from value frequency**. Introduce a *second*, high-frequency act that travels the same rails and carries the gratitude semantics as ambient payload, while the gratitude itself remains sparing and recipient-initiated. That high-frequency act is **sharing**, and the unit that carries it is the **B-Link℠**: a link-preview that rides the universal Open Graph / unfurling infrastructure into every messaging and social surface, with no platform integration required.
 
-The share is the wedge. People can share many times a day; they should thank rarely. Decoupling the two lets gratitude acquire a viral surface without cheapening the gratitude. This document argues the thesis, distinguishes it from superficially similar growth tactics, specifies the asymmetry that must be preserved, and states the risks and the validation path honestly.
+The share is the wedge. People can share many times a day; they should thank rarely. Decoupling the two lets gratitude acquire a viral surface without cheapening the gratitude. Section 9 asks, as a stated bet with its falsifiers, whether a shop's order can play a smaller version of the same role, with a thank-you sticker the customer may pass on. This document argues the thesis, distinguishes it from superficially similar growth tactics, specifies the asymmetry that must be preserved, and states the risks and the validation path honestly.
 
 ---
 
@@ -49,10 +49,11 @@ The share is the wedge. People can share many times a day; they should thank rar
 6. [The asymmetry that must be preserved](#6-the-asymmetry-that-must-be-preserved)
 7. [The wedge for the internet humanity layer](#7-the-wedge-for-the-internet-humanity-layer)
 8. [Implications across HeartBank's surfaces](#8-implications-across-heartbanks-surfaces)
-9. [What this is not](#9-what-this-is-not)
-10. [Risks and honest limits](#10-risks-and-honest-limits)
-11. [Validation path](#11-validation-path)
-12. [Institutional posture](#12-institutional-posture)
+9. [A second wedge? The order](#9-a-second-wedge-the-order)
+10. [What this is not](#10-what-this-is-not)
+11. [Risks and honest limits](#11-risks-and-honest-limits)
+12. [Validation path](#12-validation-path)
+13. [Institutional posture](#13-institutional-posture)
 
 ---
 
@@ -179,9 +180,57 @@ This reframes Proof of Humanity from a protocol users must be persuaded to adopt
 
 Across all surfaces the principle is constant: **let the frequent act distribute, let the sparing act mean.**
 
+## 9. A second wedge? The order
+
+A woman in a village sells dried mango and fish sauce from her front room. Into almost every bag she packs, she already tucks a thank-you of her own: a line in her handwriting, sometimes a short video sent to the buyer's phone. Nobody asked her to. It is simply what she does.
+
+That small habit raises a question this paper's thesis invites. Buying is one of the frequent acts §1 named: a shop sends out orders many times a week. Thanking should stay rare. Could the order do for gratitude some of what the share does?
+
+**The carrier.** A B-Stamp™ is a small purple sticker with a code a phone can scan. Scanning it opens a page with a giver's words, sometimes their voice, and sometimes a promise of time together. In the plan HeartBank will test, a shop puts one stamp in an order carrying its own thanks to the customer, and adds a second, blank one for the customer to use on a gift of their own. The companion position *Thanks Travel With the Goods* describes the plan and its one-village test in full; this section adds only the argument about frequency.
+
+**The order is not a share, and the difference matters.** In §2 the person who distributes is the person who shares, and each share is their own choice. In an order, the shop decides how often stamps go out. Seen honestly, a stamp in a parcel is closer to the package inserts sellers have long used than to a share, and the table in §3 already files seller-pushed carriers under its weakest row. So the claim has to be smaller than *the share, again*:
+
+```
+   WHERE THE SHARE-LIKE STEP IS
+
+   #shop ──order──▶ @customer ══gift══▶ @loved one ┄┄thank?┄┄▶ #shop
+          offered        ▲ chosen               chosen, rare
+          as often       │
+          as people buy  the only step that is a share:
+                         the customer decides to pass it on
+```
+
+The order supplies the **opportunity**, as often as people buy. Most stamps will never leave the customer's hands. The step that matches this paper's share is the customer choosing to put the blank stamp on a gift of their own, with their own words. The thank that might come back is the rare, recipient-chosen act, as it is for the share.
+
+**Why §6 binds harder here.** When the seller controls the carrier, the carrier is where an advertisement would hide. So:
+
+- **The shop's thanks to its customer asks for nothing.** It is the seller's own note, as before, with no request to thank, review, re-gift or share. Whether a seller's thank-you, by its warmth alone, already leans on the customer is a fair question, and an open one.
+- **The gift's recipient may thank the shop; nothing invites them to.** The way to thank is there, stated once, with no button pressed into view, no reminder and no count.
+- **The shop's name is where the sticker came from, never a promotion.** It appears once, in small type, after the giver's own words, and the giver may hide it before giving. No offer, coupon, discount or *visit us* is ever written into someone else's gift.
+- **A shop sees no list of who received its stamps and no count.** People who reach a shop do so by its address, carried on a gift; there is no directory of shops, no sorting by thanks, and no "top shops".
+
+**What the absence of a ranking does not remove.** No ranking is computed or shown. But a shop that sends more orders puts out more stamps, so its name travels further. That is an advantage of size that no one computes and no one can switch off, and it is stated here rather than denied.
+
+**What already exists.** None of the pieces is new. Online stores already put a code on a packing slip that opens the sender's video message. Amazon's gift receipt has carried a code that lets the person who received a gift send a thank-you note to the person who sent it ([International Business Times, 2015](https://www.ibtimes.com/amazon-beefs-gift-receipt-service-automated-thank-you-notes-2228033)); there the thanks go to the giver, here they may also go to the shop. Refer-a-friend cards in delivery boxes pass a friend a discount: they carry a price, not a thank-you. HeartBank's own quick search found every part of the sticker somewhere already, and the check it relied on did not pass its own test, so this section claims nothing new. Sellers also describe package inserts as a cheap way to win customers; that is the use this section refuses, and the reason §10 (*What this is not*) still binds.
+
+**A stated bet, with its falsifiers.** Only one step has been seen: one home seller putting a thank-you in every order, unprompted. That many village homes also run a shop is HeartBank's belief from living there, not a measurement. Everything past the seller's note is a prediction, written down publicly before the first stamp. Two of them test this section's claim directly:
+
+| Prediction | What it says | What would prove the wedge wrong |
+|---|---|---|
+| **P-VL1** | At least 10% of the free stamps shops include are used by the customer on a gift of their own | fewer: the order offers, but the customer does not pass it on; there is no share-like step |
+| **P-VL2** | At least 5% of those gifts' recipients thank the shop within 30 days | fewer: the thank does not come back |
+
+P-VL3 to P-VL7 (time together, a supplier, the next circle, money between shops, new buyers) belong to the companion position and are read there, once, after the season, across the whole village and never for one shop.
+
+**Our stake.** HeartBank earns from people holding a name in its registry. People who meet a stamp may later choose to hold one, so HeartBank has a commercial interest in stamps traveling widely, and a section arguing that the order distributes should be read with that in mind.
+
+**What would reopen this section.** If P-VL1 fails, the order is not a second wedge in that village, and this section will say so in its next revision. If thanks ever rise toward the frequency of orders, the asymmetry of §6 has broken, and the stamp leaves the order before the thank is allowed to become routine.
+
+*HeartBank® is a data bank of gratitude. It does not hold customer funds and is not a chartered bank. Any money a reader chooses to give or pay moves on the parties' own payment rails, in Cambodia by KHQR or cash, and never through HeartBank.*
+
 ---
 
-## 9. What this is not
+## 10. What this is not
 
 To prevent mis-reading, HeartBank states what the share-wedge is **not**:
 
@@ -192,7 +241,7 @@ To prevent mis-reading, HeartBank states what the share-wedge is **not**:
 
 ---
 
-## 10. Risks and honest limits
+## 11. Risks and honest limits
 
 1. **Debasement if the asymmetry is violated.** The chief risk. Aggressive thank-CTAs would train thank-blindness. Mitigated by encoding the asymmetry into the primitive (§6), but it remains a discipline.
 2. **Thank-bait spam.** A high-frequency, gratitude-bearing carrier invites humans to spam low-value shares for tips. Mitigated by recipient-initiated thanks, Proof-of-Humanity gating, and quality/rate signals — but not eliminated.
@@ -202,7 +251,7 @@ To prevent mis-reading, HeartBank states what the share-wedge is **not**:
 
 ---
 
-## 11. Validation path
+## 12. Validation path
 
 HeartBank treats the thesis as a claim to be tested, not assumed:
 
@@ -214,7 +263,7 @@ HeartBank treats the thesis as a claim to be tested, not assumed:
 
 ---
 
-## 12. Institutional posture
+## 13. Institutional posture
 
 > *HeartBank grows by letting people share freely and thank rarely. The share is the wedge — the frequent, mission-aligned, universally-portable act that carries reciprocity infrastructure into every surface we do not own — while the thank stays sparing and sacred, protected by an asymmetry we build into the primitive itself. We will not buy distribution by debasing gratitude. We will earn it by making a quiet kindness legible, and then leaving the acknowledgment of it entirely in the hands of the one who received it.*
 
