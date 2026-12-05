@@ -115,4 +115,4 @@ heartbank.net redeployed (its copy is synced at build; the deployed bundle carri
 
 ### 2026-12-04 (evening) — `positions/share-is-the-wedge`, second revision of the day
 
-`.ots` (the morning's, upgraded to Bitcoin-complete first) → `.r5.ots`; re-stamped, calendar-only at push. §9's open question answered on the founder's ruling (§thank-forward-and-the-linked-stamp): the free stamp and any treat are the shop's gifts for thanking forward, with no request; any holder may link a spare stamp to the next. **Chain:** OTS + TSA (second `2026-12-04` manifest) + index 2.5.94. No DOI (position).
+`.ots` (the morning's, upgraded to Bitcoin-complete first) → `.r5.ots`; re-stamped, calendar-only at push. §9's open question answered on the founder's ruling (§thank-forward-and-the-linked-stamp): the free stamp and any treat are the shop's gifts for thanking forward, with no request; any holder may link a spare stamp to the next. **Chain:** OTS + TSA (`2026-12-05.sha256`, the workflow names it by UTC date) + index 2.5.94. No DOI (position).
