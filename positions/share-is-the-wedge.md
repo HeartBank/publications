@@ -186,7 +186,7 @@ A woman in a village sells dried mango and fish sauce from her front room. Into 
 
 That small habit raises a question this paper's thesis invites. Buying is one of the frequent acts §1 named: a shop sends out orders many times a week. Thanking should stay rare. Could the order do for gratitude some of what the share does?
 
-**The carrier.** A B-Stamp™ is a small purple sticker with a code a phone can scan. Scanning it opens a page with a giver's words, sometimes their voice, and sometimes a promise of time together. In the plan HeartBank will test, a shop puts one stamp in an order carrying its own thanks to the customer, and adds a second, blank one for the customer to use on a gift of their own. The companion position *Thanks Travel With the Goods* describes the plan and its one-village test in full; this section adds only the argument about frequency.
+**The carrier.** A B-Stamp™ is a small purple sticker with a code a phone can scan. Scanning it opens a page with a giver's words, sometimes their voice, and sometimes a promise of time together. In the plan HeartBank will test, a shop puts one stamp in an order carrying its own thanks to the customer, and adds a second, blank one: the shop's gift, for the customer to thank someone forward by putting it on a gift of their own. A stamp can also be linked to the next one, so anyone who holds a spare can add it to the loop and give it forward too; linking a spare gives someone else the means to thank forward. The companion position *Thanks Travel With the Goods* describes the plan and its one-village test in full; this section adds only the argument about frequency.
 
 **The order is not a share, and the difference matters.** In §2 the person who distributes is the person who shares, and each share is their own choice. In an order, the shop decides how often stamps go out. Seen honestly, a stamp in a parcel is closer to the package inserts sellers have long used than to a share, and the table in §3 already files seller-pushed carriers under its weakest row. So the claim has to be smaller than *the share, again*:
 
@@ -204,10 +204,10 @@ The order supplies the **opportunity**, as often as people buy. Most stamps will
 
 **Why §6 binds harder here.** When the seller controls the carrier, the carrier is where an advertisement would hide. So:
 
-- **The shop's thanks to its customer asks for nothing.** It is the seller's own note, as before, with no request to thank, review, re-gift or share. Whether a seller's thank-you, by its warmth alone, already leans on the customer is a fair question, and an open one.
+- **The shop's thanks to its customer is not the invitation.** It thanks the customer for an order already paid, so it closes that exchange and opens no debt. The stronger pull is the free stamp and any treat, because they are gifts from the shop, and gifts are known to make people feel they owe something back. So neither comes with a request: the free stamp's purpose, to thank someone forward, is said once, and nobody is reminded to use it.
 - **The gift's recipient may thank the shop; nothing invites them to.** The way to thank is there, stated once, with no button pressed into view, no reminder and no count.
 - **The shop's name is where the sticker came from, never a promotion.** It appears once, in small type, after the giver's own words, and the giver may hide it before giving. No offer, coupon, discount or *visit us* is ever written into someone else's gift.
-- **A shop sees no list of who received its stamps and no count.** People who reach a shop do so by its address, carried on a gift; there is no directory of shops, no sorting by thanks, and no "top shops".
+- **A shop sees no list of who received its stamps and no count.** Where stamps are linked, the loop shows only the thanks each person chose to make public, the recent ones, never a count, a length or a map of how far a stamp went. People who reach a shop do so by its address, carried on a gift; there is no directory of shops, no sorting by thanks, and no "top shops".
 
 **What the absence of a ranking does not remove.** No ranking is computed or shown. But a shop that sends more orders puts out more stamps, so its name travels further. That is an advantage of size that no one computes and no one can switch off, and it is stated here rather than denied.
 
