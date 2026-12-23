@@ -106,7 +106,7 @@ WHO DOES WHAT
 
 The caretakers in the design are machines. Their public name is B-Monk™, and the name carries a warning the design does not get to drop: they are not ordained, they hold no office, and they are not monks. They wear a work apron, not a robe. The rest of this paper calls them caretakers.
 
-The place they would keep is a Silica Wat ℠, which in this design is a rest area on a walking path: a roof, water, a lamp, a garden, and a kitchen, with no shrine and no image of the Buddha. The rest of this paper calls it a rest area. The research paper that specifies it is *Silica Wat as Hybrid Food Network* ([silica-wat-food-network](https://thonly.org/research/silica-wat-food-network)). This position is ahead of that paper. Section 9 says how.
+The place they would keep is a Silica Wat ℠, which in this design is a rest area on a walking path: a roof, water, a lamp, a garden, and a kitchen, with no shrine and no image of the Buddha. The rest of this paper calls it a rest area. The research paper that specifies it is *Silica Wat as Hybrid Food Network* ([silica-wat-food-network](https://thonly.org/research/silica-wat-food-network)). That paper was revised on 23 December 2026 to follow this position.
 
 ---
 
@@ -218,7 +218,7 @@ Done, as of this draft:
 
 - The commitment is ruled. A human hand serves every traveler, not only a monk. A stall is a machine with a person, or it is closed. The chain of walkers is an invitation. The telos is the sentence in the title. The meal left for a caretaker to hand over is refused, for the reason in §5.
 - A public page shows the rest area as a design, and says none of it is built.
-- A research paper specifies the rest area, the caretaker's apron, and the monastic rules the form is trying to fit. It is deposited. Its section on who hands the food still says a human hand for an ordained guest, and still says lay guests may take their own meal at a stall with no person. Both sentences are now behind this position. They will be revised in that paper's next version. Until that version, the deposited paper and this one disagree, and this one is the commitment.
+- A research paper specifies the rest area, the caretaker's apron, and the monastic rules the form is trying to fit. Until 23 December 2026 it said a human hand was needed only for an ordained guest, and that lay guests could take their own meal at a stall with no person. It was revised that day to follow this position: a person hands the meal to every guest, and the stall closes when no person is there. The earlier arrangement stays in that paper, marked as superseded. Where any older copy disagrees with this position, this one is the commitment.
 
 Not done:
 
