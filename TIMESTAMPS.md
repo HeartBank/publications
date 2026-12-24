@@ -116,3 +116,7 @@ heartbank.net redeployed (its copy is synced at build; the deployed bundle carri
 ### 2026-12-04 (evening) — `positions/share-is-the-wedge`, second revision of the day
 
 `.ots` (the morning's, upgraded to Bitcoin-complete first) → `.r5.ots`; re-stamped, calendar-only at push. §9's open question answered on the founder's ruling (§thank-forward-and-the-linked-stamp): the free stamp and any treat are the shop's gifts for thanking forward, with no request; any holder may link a spare stamp to the next. **Chain:** OTS + TSA (`2026-12-05.sha256`, the workflow names it by UTC date) + index 2.5.94. No DOI (position).
+
+### 2026-12-23 — `positions/the-loop-is-human` · `white-papers/factory-333-workshop-no-footprint`
+
+`.ots` → `.r1.ots` and `.r5.ots` (both retiring proofs Bitcoin-complete); re-stamped (`827775169801…`, `ea2ff52f3c74…`), calendar-only at push. The Loop Is Human: two sentences now that the food paper follows it. Factory 333: the plant form (§7.1, §10). **Chain:** OTS + TSA (`2026-12-23.sha256`) + index 2.5.96 for Factory 333; The Loop Is Human is HELD (`holds.json`), its first deposit after `/polish`. No DOI.
